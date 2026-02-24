@@ -1,0 +1,67 @@
+/* ページ全体の基本設定 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    background:
+        linear-gradient(135deg, #e0e0e055 25%, transparent 25%) -5px 0/ 10px 10px,
+        linear-gradient(225deg, #e0e0e0 25%, transparent 25%) -5px 0/ 10px 10px,
+        linear-gradient(315deg, #e0e0e055 25%, transparent 25%) 0px 0/ 10px 10px,
+        linear-gradient(45deg, #e0e0e0 25%, #ffffff 25%) 0px 0/ 10px 10px;
+}
+
+/* ヘッダーの定義 */
+nav {
+    background-color: #f8f9fa;
+    padding: 5px;
+    margin-bottom: 5px;
+    font-size: large;
+}
+
+/* メニューの横並び設定 */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+}
+
+/* 各ボタンを横にいっぱいまで広げる設定（Tkinterの sticky=tk.EW 相当） */
+nav ul li {
+    flex: 1; /* 余白を均等に分配し、要素を広げる */
+}
+
+nav ul li a {
+    display: block;
+    padding: 20px 0; /* 左右の固定余白を0にし、横幅はflexに任せる */
+    color: #333;
+    background-color: #e0e0e0;
+    text-decoration: none;
+    text-align: center;
+}
+
+nav ul li a:hover {
+    background-color: #d0d0d0;
+}
+
+nav h1 {
+    color: #333;
+    text-align: left;
+    margin-top: 50px;
+    background-color: #f8f9fa;
+    margin-bottom: 0;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+}
+
+.header-title a {
+    text-decoration: none;
+    color: #333;
+}
+
+.header-logo {
+    width: 100px;
+    height: auto;
+    margin-right: 10px;
+}
